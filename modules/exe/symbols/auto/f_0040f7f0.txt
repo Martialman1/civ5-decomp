@@ -57,10 +57,12 @@
 0x0093967c __imp__malloc
 0x00939640 __imp__wcscpy_s
 0x0040f7f0 ?InstallMods_0040f7f0@ModFolders_0040f2b0@@QAE_NXZ
+0x004129b0 ?StartThread_004129b0@@YGPAUThread_004129b0@@PAU1@UModInstaller_0040f7f0@@@Z
 0x00417b80 ??0InstallJob_0040f7f0@@QAE@ABU0@@Z
 0x004197c0 ?AllocateTexts_004197c0@@YGPAV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@PAUWideTexts_0040f7f0@@I@Z
 0x00419700 ?GrowTexts_00419700@@YGXPAUWideTexts_0040f7f0@@I@Z
 0x004196b0 ?CopyConstructStrings_004196b0@@YGXPAUWideStringArray_004196b0@@PBU1@@Z
+0x00413360 ?InstallThread_00413360@@YGKPAX@Z
 0x004063c0 ?handle_perror@@YAXHPBD@Z
 0x004064d0 ?ThrowWindowsError_0040f7f0@@YIXK@Z
 0x00401a70 ?Allocate_00404ce0@@YAPAXI@Z

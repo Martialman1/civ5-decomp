@@ -1,0 +1,7 @@
+0x0063ae40 ?UpdateItem@Owner_006363c0@@QAEXPAUItem_00648510@@@Z
+0x0063ac70 ?StartMove@Battle_0063ac70@@QAEXPAUMove_0063ac70@@HHH@Z
+0x004fc6e0 ?HasFlag@FlagSet_0056c3d0@@QBE_NH@Z
+0x0048ca00 ?Range@Random_0048ca00@@QAEMMM@Z
+0x00636800 ?WrapAngle_00636800@@YAMM@Z
+0x00a1bc68 __real@00000000
+0x00a1bce0 __real@40000000

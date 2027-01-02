@@ -1,0 +1,10 @@
+0x00631db0 ?MakeUneven@RiverLines_00631db0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x004769c0 _GetTempHeap
+0x00476b80 ?Contains@TempHeap@@QBEHPAX@Z
+0x00476b30 ?Release@TempHeap@@QAEXH@Z
+0x00631390 ??0Curve_00631db0@@QAE@IUVec2_00631db0@@@Z
+0x0062c0e0 ?MakeCoarser@Curve_00631db0@@QAEXXZ
+0x00631400 ?MakeFiner@Curve_00631db0@@QAEXXZ
+0x00939624 __imp__rand
+0x00969aa8 __real@40f00000

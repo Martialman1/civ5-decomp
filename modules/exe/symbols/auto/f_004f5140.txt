@@ -1,0 +1,9 @@
+0x004f5140 ?GetEdgePoints@Ribbon_004f5140@@QAEXUEdge_0062c830@@PAV?$FStaticVector@UElem_004e9b00@@$03$0A@$0DL@$0A@@@@Z
+0x0095274c __real@3f5ae148
+0x00952750 __real@3e147ae2
+0x00b20ac8 ?g_akHexDirections_0060a330@@3QBUHexVector_0060a330@@B
+0x0094ee9c ?g_aucOppositeDirection_0094ee9c@@3QBEB
+0x00951ab4 ?g_aucSides_0062c830@@3QBEB
+0x00c165e0 ?g_kFromWorld_007ae230@@3UD3DXMATRIX@@A
+0x004e9000 ?GetCellColour_004e9000@@YAXPBHPAUD3DXVECTOR4@@@Z
+0x004e9b00 ?GrowSize@?$FStaticVector@UElem_004e9b00@@$03$0A@$0DL@$0A@@@QAEXI@Z

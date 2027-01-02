@@ -1,0 +1,5 @@
+0x00927ee0 ??__Eg_kCounter_00b48840@@YAXXZ
+0x00a1a6ec ?g_apfnCounter_00a1a6ec@@3QBQAXB
+0x00b48840 ?g_kCounter_00b48840@@3UCounter_00927ee0@@A
+0x00936900 ?StopCounter_00936900@@YAXXZ
+0x00889d93 _atexit

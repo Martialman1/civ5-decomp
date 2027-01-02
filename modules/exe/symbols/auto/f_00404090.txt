@@ -1,0 +1,7 @@
+0x00404090 ?local_spawn_root_and_wait@RootScheduler_00404090@@QAEXAAVtask@tbb@@AAPAV23@@Z
+0x00403da0 ?Run_00403da0@Scheduler_005f01ce0@@QAEXPAX0@Z
+0x00403110 ?allocate_task@Scheduler_00404090@internal@tbb@@QAEAAVtask@3@IPAV43@PAX@Z
+0x004019a0 ?NFS_Allocate@internal@tbb@@YAPAXIIPAX@Z
+0x00b420cc ?g_pfnAcquired_00403d00@@3P6AXPCX@ZA
+0x00a14070 ?vt_00b82570@@3PAXA
+0x00402fe0 ??1auto_empty_task_00404090@internal@tbb@@QAE@XZ

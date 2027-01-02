@@ -5,3 +5,6 @@
 0x0041a160 ?_Rrotate@TreeNode_0041a160@@QAEXPAPAU1@@Z
 0x00419980 ?Step@Tree_00419dc0@@CAXPAPAUNode_00419dc0@@@Z
 0x0041a340 ?Last@Tree_00419dc0@@CAPAUNode_00419dc0@@PAU2@@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x00467610 ?Free@Allocator_0045dc20@@SGXPAXIPAV1@@Z
+0x00419dc0 ?Erase@Tree_00419dc0@@QAG?AUIterator_00419dc0@@U2@@Z

@@ -1,10 +1,11 @@
-// c5d-cflags: +/Oy- +/GS- -/EHsc -/GL
-// c5d-review: #pragma comment keeps a function, which only other files calls.
+// c5d-cflags: +/Oy- +/GS- -/EHsc
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: the library's push_back, insert and _Allocate have copies here with __declspec(noinline), because the original calls
 // them; _Insert_n, _Uninit_fill_n and _Copy_backward_opt are static functions, so that the linker can build the count of one into
 // the first and choose the registers of the others. SyncSubscribedMods is only a stand-in that calls them.
 // The library's vector for the files of the Steam Workshop.
 #include <vector>
+#include <new>
 #include <stdlib.h>
 
 // src: GUESS (confidence: medium) [0x0045dc20]
@@ -46,6 +47,12 @@ static __declspec(noinline) WorkshopFile_00415d60* CopyBackward_00416ef0(Worksho
         *--pkTo = *--pkLast;
     return pkTo;
 }
+// src: LIB [0x00416da0]
+static __declspec(noinline) void Fill_00416da0(WorkshopFile_00415d60* pkFirst, WorkshopFile_00415d60* pkLast, const WorkshopFile_00415d60& kValue)
+{
+    for (; pkFirst != pkLast; ++pkFirst)
+        *pkFirst = kValue;
+}
 // The library's vector with its insides open.
 // src: GUESS (confidence: low)
 class Vector_00415d60 : public std::vector<WorkshopFile_00415d60>
@@ -60,6 +67,36 @@ public:
     using std::vector<WorkshopFile_00415d60>::_Destroy;
     using std::vector<WorkshopFile_00415d60>::_Xlen;
 };
+// src: LIB [0x00416f30]
+static __declspec(noinline) WorkshopFile_00415d60* __cdecl CopyNew_00416f30(std::vector<WorkshopFile_00415d60>::iterator itFirst, std::vector<WorkshopFile_00415d60>::iterator itLast, WorkshopFile_00415d60* pkTo,
+    std::_Nonscalar_ptr_iterator_tag, std::_Range_checked_iterator_tag)
+{
+    for (; itFirst != itLast; ++pkTo, ++itFirst)
+        ::new ((void*)pkTo) WorkshopFile_00415d60(*itFirst);
+    return pkTo;
+}
+// The library's reserve, also as a function of this file.
+// src: LIB [0x004157a0]
+static __declspec(noinline) void __stdcall Reserve_004157a0(Vector_00415d60* pkThis, size_t uiCount)
+{
+    if (pkThis->max_size() < uiCount)
+        Vector_00415d60::_Xlen();
+    else if (pkThis->capacity() < uiCount)
+    {
+        WorkshopFile_00415d60* pkNew = std::_Allocate(uiCount, (WorkshopFile_00415d60*)0);
+        CopyNew_00416f30(pkThis->begin(), pkThis->end(), pkNew, std::_Ptr_cat(pkNew, pkNew), std::_Range_checked_iterator_tag());
+        const size_t uiSize = pkThis->_Mylast - pkThis->_Myfirst;
+        if (pkThis->_Myfirst != 0)
+        {
+            void* pBlock = pkThis->_Myfirst;
+            if (!TryFreeSmallObject_0045dc20(pBlock))
+                free(pBlock);
+        }
+        pkThis->_Myend = pkNew + uiCount;
+        pkThis->_Mylast = pkNew + uiSize;
+        pkThis->_Myfirst = pkNew;
+    }
+}
 // The library's _Insert_n as a function of this file, so that the linker builds the count of one into it.
 // src: LIB [0x00415d60]
 static void __stdcall InsertN_00415d60(Vector_00415d60* pkThis, std::vector<WorkshopFile_00415d60>::const_iterator itWhere, size_t uiCount, const WorkshopFile_00415d60& kValue)
@@ -94,7 +131,7 @@ static void __stdcall InsertN_00415d60(Vector_00415d60* pkThis, std::vector<Work
         pkThis->_Umove(itWhere._Myptr, pkThis->_Mylast, itWhere._Myptr + uiCount);
         FillNew_00416bf0(pkThis->_Mylast, uiCount - (pkThis->_Mylast - itWhere._Myptr), kCopy, pkThis->_Alval);
         pkThis->_Mylast += uiCount;
-        std::fill(itWhere._Myptr, pkThis->_Mylast - uiCount, kCopy);
+        Fill_00416da0(itWhere._Myptr, pkThis->_Mylast - uiCount, kCopy);
     }
     else
     {
@@ -103,7 +140,7 @@ static void __stdcall InsertN_00415d60(Vector_00415d60* pkThis, std::vector<Work
         pkThis->_Mylast = pkThis->_Umove(pkOldEnd - uiCount, pkOldEnd, pkThis->_Mylast);
         CopyBackward_00416ef0(itWhere._Myptr, pkOldEnd - uiCount, pkOldEnd, std::random_access_iterator_tag(),
             std::_Ptr_cat(pkOldEnd, pkOldEnd), std::_Range_checked_iterator_tag());
-        std::fill(itWhere._Myptr, itWhere._Myptr + uiCount, kCopy);
+        Fill_00416da0(itWhere._Myptr, itWhere._Myptr + uiCount, kCopy);
     }
 }
 // src: LIB [0x00415a40]
@@ -131,10 +168,13 @@ int UseFiles_00414c10(std::vector<WorkshopFile_00415d60>* pkFiles);
 
 // Only a stand-in so far.
 // src: GUESS (confidence: low) [0x00414c10]
-int SyncSubscribedMods_00414c10(const unsigned __int64* pulFirst, const unsigned __int64* pulLast)
+int SyncSubscribedMods_00414c10(const unsigned __int64* pulFirst, const unsigned __int64* pulLast);
+// src: GUESS (confidence: low)
+int Draft_00414c10(const unsigned __int64* pulFirst, const unsigned __int64* pulLast)
 {
     std::vector<WorkshopFile_00415d60> kFiles;
     WorkshopFile_00415d60 kFile;
+    Reserve_004157a0((Vector_00415d60*)&kFiles, pulLast - pulFirst);
     for (; pulFirst != pulLast; ++pulFirst)
     {
         GetWorkshopFile_0041a7a0(*pulFirst, &kFile);
@@ -142,4 +182,4 @@ int SyncSubscribedMods_00414c10(const unsigned __int64* pulFirst, const unsigned
     }
     return UseFiles_00414c10(&kFiles);
 }
-#pragma comment(linker, "/include:?SyncSubscribedMods_00414c10@@YAHPB_K0@Z")
+#pragma comment(linker, "/include:?Draft_00414c10@@YAHPB_K0@Z")

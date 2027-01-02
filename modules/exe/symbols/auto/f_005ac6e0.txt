@@ -1,0 +1,17 @@
+0x005ac6e0 ?Draw_005ac6e0@View_005ad7d0@@QAEXH@Z
+0x005abfa0 ?DrawBase_005abfa0@View_005ad7d0@@AAEXHMABUPlace_005ac6e0@@@Z
+0x005ab150 ?DrawLayer_005ab150@View_005ad7d0@@AAEXHMABUPlace_005ac6e0@@M@Z
+0x0080e772 _D3DXMatrixScaling@16
+0x0080e76c _D3DXMatrixTranslation@16
+0x00833720 ?BeginBatch@DrawBatchQueue_008337a0@@QAEIPAXII00UBatchVec4_008337a0@@M_N2I@Z
+0x00833ba0 ?Commit@DrawBatchQueue_008337a0@@QAEHXZ
+0x008334c0 ?Enqueue@DrawBatchQueue_008337a0@@QAEXH@Z
+0x005b2620 ?Draw@Owner_005b2620@@QAEXPAVQueue_005b2620@@@Z
+0x00c1657c ?g_kMapMin_007ae230@@3URange_007ae230@@A
+0x00c16594 ?g_kMapSize_007ae230@@3URange_007ae230@@A
+0x00a2b69c ?g_fLowPart_00a2b69c@@3MB
+0x00961870 __real@43ff0000
+0x0096186c __real@42600000
+0x00961868 __real@433f4000
+0x00961840 ??_C@_0P@MLLDEDB@FOW?5Base?5Layer?$AA@
+0x00961850 ??_C@_0O@NHEALIF@FOW?5Particles?$AA@

@@ -2,8 +2,10 @@
 // c5d-review: #pragma comment keeps the class's outer functions, so that the ones they use are only reached through them
 // and take their arguments in registers, as in the original. __forceinline says where the original has a
 // helper's body.
-// The game's settings files (.ini): groups of named values with comments. The functions that read and write the text
-// are only declared here.
+// c5d-review: CallWrite_0046c150 is an exported caller that only stands in for another one.
+// c5d-review: an unused aligned local in ~Line_0046aac0 gives the function that uses it the original's aligned frame.
+// The game's settings files (.ini): groups of named values with comments. The functions that read a file's text are
+// only declared here.
 #include <malloc.h>
 #include <stdlib.h>
 #include <string.h>
@@ -589,6 +591,81 @@ extern const char g_szNumber_009f90b0[];     // src: EXE [0x009f90b0]
 extern const char g_szNumber_009f9098[];     // src: EXE [0x009f9098]
 extern const char g_szNumber_009f90c8[];     // src: EXE [0x009f90c8]
 
+// The line writer by the name it has in its own file.
+// src: GUESS (confidence: low)
+class FStringA_0047b2f0;
+// src: GUESS (confidence: low)
+class TextFile_0047b2f0
+{
+public:
+    // src: GUESS (confidence: low) [0x00483b00]
+    int WriteText(const FStringA_0047b2f0& strText);
+};
+// A line of text.
+// src: GUESS (confidence: medium)
+class Line_0046aac0 : public TextBase_0046aac0
+{
+public:
+    // src: GUESS (confidence: medium)
+    __forceinline Line_0046aac0() {}
+    // src: GUESS (confidence: medium)
+    __forceinline ~Line_0046aac0()
+    {
+        // Never read. The original has an 8-byte aligned frame here with nothing in it, so its code has some aligned local
+        // that the compiler dropped; this stands for it.
+        __declspec(align(8)) int iUnused = 0;
+        StringData_0046aac0* const pkData = GetData();
+        if (pkData && pkData != &s_kEmpty_0040a570 && !pkData->m_bFixed)
+            FireDelete_0046aac0(pkData);
+    }
+    // src: GUESS (confidence: medium)
+    void operator=(const char* szText) { TextBase_0046aac0::operator=(szText); }
+    // Takes an empty text, in place.
+    // src: GUESS (confidence: low)
+    __forceinline void Clear(const char* szEmpty)
+    {
+        if (szEmpty != m_pszString)
+            Empty();
+    }
+    // src: SDK (FString.h)
+    __forceinline void SetFixedBuffer(char* pcBuffer)
+    {
+        ((FStringRef_0040a6b0*)this)->Release();
+        m_pszString = pcBuffer;
+    }
+};
+// Room for a string's text next to the string.
+// src: SDK (FString.h)
+template <int nLENGTH>
+class FixedBuffer_0046aac0
+{
+public:
+    // src: SDK (FString.h)
+    __forceinline FixedBuffer_0046aac0(Line_0046aac0& kLine)
+    {
+        m_sLocked = 0;
+        m_sFixed = 1;
+        m_iAllocLength = nLENGTH;
+        m_iDataLength = 0;
+        m_szStringBuffer[0] = 0;
+        kLine.SetFixedBuffer(m_szStringBuffer);
+    }
+
+private:
+    int m_iAllocLength;              // src: SDK (FString.h)
+    int m_iDataLength;               // src: SDK (FString.h)
+    short m_sLocked;                 // src: SDK (FString.h)
+    short m_sFixed;                  // src: SDK (FString.h)
+    char m_szStringBuffer[nLENGTH];  // src: SDK (FString.h)
+};
+// ""
+extern const char g_szEmpty_009f5f75[];      // src: EXE [0x009f5f75]
+extern const char g_szEmpty_009f5f76[];      // src: EXE [0x009f5f76]
+extern const char g_szEmpty_009f5f77[];      // src: EXE [0x009f5f77]
+// "; %s"
+extern const char g_szComment_009f90e0[];    // src: EXE [0x009f90e0]
+extern const char g_szComment_009f90f0[];    // src: EXE [0x009f90f0]
+
 // A settings file.
 // src: GUESS (confidence: medium)
 class IniFile_0046b580
@@ -631,9 +708,11 @@ public:
     // src: GUESS (confidence: medium) [0x0046bf70]
     bool SetText(const char* szName, const char* szValue, const char* szComment);
     // src: GUESS (confidence: medium) [0x0046c060]
-    bool Save(const wchar_t* szFile);
+    bool __stdcall Save(const wchar_t* szFile);
     // src: GUESS (confidence: medium)
     bool IsChanged() const { return m_bChanged; }
+    // src: GUESS (confidence: low)
+    bool CallWrite(TextFile_0046aac0& kFile) { return Write(kFile); }
 
 private:
     // src: GUESS (confidence: medium) [0x0046ac40]
@@ -644,6 +723,13 @@ private:
     void AddComment(const char* szComment);
     // src: GUESS (confidence: medium) [0x0046c150]
     bool __stdcall Write(TextFile_0046aac0& kFile);
+    // Writes one line; false if not all of it was written.
+    // src: GUESS (confidence: medium)
+    static __forceinline bool WriteLine(TextFile_0046aac0& kFile, const Line_0046aac0& kLine)
+    {
+        const int iLength = kLine.GetLength();
+        return ((TextFile_0047b2f0&)kFile).WriteText((const FStringA_0047b2f0&)kLine) == iLength;
+    }
     // src: GUESS (confidence: medium)
     __forceinline void Clear()
     {
@@ -713,6 +799,65 @@ bool IniFile_0046b580::Load(const wchar_t* szFile)
         return bOK;
     }
     return false;
+}
+
+bool __stdcall IniFile_0046b580::Save(const wchar_t* szFile)
+{
+    TextFile_0046aac0 kFile;
+    bool bOK = false;
+    if (szFile)
+    {
+        const int iError = kFile.OpenWide(szFile, 2, 0, 0);
+        if (iError == 0)
+            kFile.Start(true);
+        m_iError = iError;
+        bOK = iError == 0;
+        if (bOK)
+        {
+            bOK = Write(kFile);
+            kFile.Close();
+        }
+    }
+    return bOK;
+}
+
+bool __stdcall IniFile_0046b580::Write(TextFile_0046aac0& kFile)
+{
+    Line_0046aac0 kLine;
+    FixedBuffer_0046aac0<1024> kBuffer(kLine);
+    bool bOK = true;
+    if (m_kComments.GetSize() != 0)
+    {
+        for (unsigned int i = 0; bOK && i < m_kComments.GetSize(); ++i)
+        {
+            kLine.Format(g_szComment_009f90e0, (const char*)m_kComments.m_pkFirst[i]);
+            bOK &= WriteLine(kFile, kLine);
+        }
+        kLine = g_szEmpty_009f5f75;
+        bOK &= WriteLine(kFile, kLine);
+    }
+    for (int i = 0; bOK && i < (int)m_kGroups.size(); ++i)
+    {
+        kLine.Format("[%s]", (const char*)m_kGroups[i]->m_strName);
+        bOK &= WriteLine(kFile, kLine);
+        for (int j = 0; bOK && j < (int)m_kGroups[i]->m_kEntries.size(); ++j)
+        {
+            kLine = g_szEmpty_009f5f76;
+            bOK &= WriteLine(kFile, kLine);
+            if (!m_kGroups[i]->m_kEntries[j]->m_strComment.IsEmpty())
+            {
+                kLine.Format(g_szComment_009f90f0, (const char*)m_kGroups[i]->m_kEntries[j]->m_strComment);
+                bOK &= WriteLine(kFile, kLine);
+            }
+            kLine.Format("%s = %s", (const char*)m_kGroups[i]->m_kEntries[j]->m_strName,
+                (const char*)m_kGroups[i]->m_kEntries[j]->m_strText);
+            bOK &= WriteLine(kFile, kLine);
+        }
+        kLine.Clear(g_szEmpty_009f5f77);
+        bOK &= WriteLine(kFile, kLine);
+    }
+    m_bChanged = !bOK;
+    return bOK;
 }
 
 bool __stdcall IniFile_0046b580::GetInt(const char* szName, int* piValue) const
@@ -1080,6 +1225,20 @@ bool Config_00496670::GetFloat(const char* szSection, const char* szName, float*
     if (m_kFile.IsChanged() && m_bAutoSave)
         Save();
     return bFound;
+}
+
+bool Config_00496670::Save()
+{
+    const wchar_t* const szFile = *(const wchar_t* const*)&m_strFile;
+    return m_kFile.Save(szFile);
+}
+
+// Stands in for another caller of Write. With it the linker passes the file in a register and the function sets its own
+// aligned frame up, as in the original.
+// src: GUESS (confidence: low)
+__declspec(dllexport) bool CallWrite_0046c150(IniFile_0046b580* pkIni, TextFile_0046aac0* pkFile)
+{
+    return pkIni->CallWrite(*pkFile);
 }
 
 #pragma comment(linker, "/include:??1IniFile_0046b580@@QAE@XZ")

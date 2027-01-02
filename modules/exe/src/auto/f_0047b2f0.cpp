@@ -1388,13 +1388,13 @@ bool XmlDocument_00479720::Save(const char* szPath)
     }
     TextRelease_00479cd0 kRelease(strText);
     TextFile_0047b2f0 kFile;
-    if (kFile.OpenText(szPath, 2, 0) == 0)
+    if (kFile.OpenText(szPath, 2, 0) != 0)
     {
-        kFile.WriteText(strText);
-        return kFile.Close() == 0;
+        ReportLastError_0048f9b0("..\\FXml.cpp", 390, "Writing FXmlDocument");
+        return false;
     }
-    ReportLastError_0048f9b0("..\\FXml.cpp", 390, "Writing FXmlDocument");
-    return false;
+    kFile.WriteText(strText);
+    return kFile.Close() == 0;
 }
 
 #pragma comment(linker, "/include:?Parse@XmlDocument_00479720@@QAE_NPAD@Z")

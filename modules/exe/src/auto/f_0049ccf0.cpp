@@ -59,11 +59,11 @@ class Base_0049cd90
 {
 public:
     // src: GUESS (confidence: low) [0x0049ccf0]
-    Base_0049cd90(int iKind);
+    Base_0049cd90(bool bGoToFolder);
     // src: GUESS (confidence: low)
     virtual ~Base_0049cd90();
     // src: GUESS (confidence: low) [0x004669b0]
-    void Init_004669b0(int iKind);
+    void Init_004669b0(bool bGoToFolder);
     // src: GUESS (confidence: low)
     bool m_b04;
     // src: GUESS (confidence: low)
@@ -89,12 +89,12 @@ public:
 };
 
 // src: GUESS (confidence: low) [0x0049ccf0]
-Base_0049cd90::Base_0049cd90(int iKind) : m_kMutex(false)
+Base_0049cd90::Base_0049cd90(bool bGoToFolder) : m_kMutex(false)
 {
     m_b04 = false;
     m_b05 = false;
     m_b06 = true;
     m_i70 = 0;
     m_i74 = 0;
-    Init_004669b0(iKind);
+    Init_004669b0(bGoToFolder);
 }

@@ -1,0 +1,5 @@
+0x0046c950 ?DeletingDestructor@Job_0046c950@@QAEPAXI@Z
+0x00a1a748 ??_7Job_0046c950@@6B@
+0x00a1a708 ??_7JobBase_0046c950@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

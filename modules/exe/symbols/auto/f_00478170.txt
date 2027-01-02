@@ -1,0 +1,4 @@
+0x00478170 ??1Part_00478170@@QAE@XZ
+0x004659a0 ??$_Destroy_range@V?$AlignedAllocator_00464f00@VLocalStringW_00461750@@@@@std@@YAXPAVLocalStringW_00461750@@0AAV?$AlignedAllocator_00464f00@VLocalStringW_00461750@@@@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939764 __imp___aligned_free

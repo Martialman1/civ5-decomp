@@ -7,7 +7,7 @@ class Base_0049cd90
 {
 public:
     // src: GUESS (confidence: low) [0x0049ccf0]
-    Base_0049cd90(int iKind);
+    Base_0049cd90(bool bGoToFolder);
     // src: GUESS (confidence: low)
     virtual ~Base_0049cd90();
     char m_ac04[0x74];  // src: GUESS (confidence: low)
@@ -17,7 +17,7 @@ class Object_0049cd90 : public Base_0049cd90
 {
 public:
     // src: GUESS (confidence: low) [0x0049cd90]
-    Object_0049cd90(int iKind);
+    Object_0049cd90(bool bGoToFolder);
     // src: GUESS (confidence: low)
     virtual ~Object_0049cd90();
     bool m_b78;                // src: GUESS (confidence: low)
@@ -30,7 +30,7 @@ public:
     std::set<int> m_kItems;    // +0xa8  src: GUESS (confidence: low)
 };
 
-Object_0049cd90::Object_0049cd90(int iKind) : Base_0049cd90(iKind)
+Object_0049cd90::Object_0049cd90(bool bGoToFolder) : Base_0049cd90(bGoToFolder)
 {
     m_b91 = false;
     m_b90 = false;

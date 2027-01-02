@@ -1,0 +1,4 @@
+0x0043a430 ?CloseSession@Host_0042d3d0@@QAEXH@Z
+0x0043a920 ?erase@?$_Hash@V?$_Hmap_traits@IHV?$hash_compare@IU?$less@I@std@@@stdext@@V?$allocator@U?$pair@$$CBIH@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBIH@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@@std@@V?$_Const_iterator@$0A@@45@@Z
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAUItem_0043a3f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@2@@std@@ABH@Z
+0x00939648 __imp__ldiv

@@ -1,0 +1,8 @@
+0x0048ed50 ?Create@Maker_0048ed50@@UAEPAXPBD@Z
+0x00422de0 ??4String_00429ae0@@QAEAAV0@PBD@Z
+0x0040a6b0 ?Release@FStringRef_0040a6b0@@QAEXXZ
+0x00481030 ?Find@Factories_0048ed50@@QBE?AVFactoryRef_0048ed50@@PBD@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x060274bc _s_kEmpty_0040a570
+0x060274c8 ?g_empty_00435a30@@3DA
+0x00939678 __imp__free

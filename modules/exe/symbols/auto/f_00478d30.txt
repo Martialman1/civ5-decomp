@@ -1,0 +1,15 @@
+0x00478d30 ?ReadString_00478d30@@YGHAAVStream_00478d30@@AAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00406220 ??0RuntimeError_00478d30@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00406280 ??1RuntimeError_00478d30@@UAE@XZ
+0x004795d0 ?ReadInt@Stream_00478d30@@QAEXPAH@Z
+0x009395ac __imp_?clear@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEXXZ
+0x00939480 __imp_?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV12@PBDI@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x0093967c __imp__malloc
+0x00939678 __imp__free
+0x009f84e4 ?g_szError_009f84e4@@3QBDB

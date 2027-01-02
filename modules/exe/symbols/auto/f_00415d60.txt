@@ -1,9 +1,16 @@
+0x00415d60 ?InsertN_00415d60@@YGXPAVVector_00415d60@@V?$_Vector_const_iterator@UWorkshopFile_00415d60@@V?$allocator@UWorkshopFile_00415d60@@@std@@@std@@IABUWorkshopFile_00415d60@@@Z
 0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
 0x0045e0a0 ??2@YAPAXI@Z
+0x00415870 ?push_back@?$vector@UWorkshopFile_00415d60@@V?$allocator@UWorkshopFile_00415d60@@@std@@@std@@QAEXABUWorkshopFile_00415d60@@@Z
+0x00415a40 ?insert@?$vector@UWorkshopFile_00415d60@@V?$allocator@UWorkshopFile_00415d60@@@std@@@std@@QAE?AV?$_Vector_iterator@UWorkshopFile_00415d60@@V?$allocator@UWorkshopFile_00415d60@@@std@@@2@V?$_Vector_const_iterator@UWorkshopFile_00415d60@@V?$allocator@UWorkshopFile_00415d60@@@std@@@2@ABUWorkshopFile_00415d60@@@Z
+0x00416c30 ??$_Allocate@UWorkshopFile_00415d60@@@std@@YAPAUWorkshopFile_00415d60@@IPAU1@@Z
 0x00415aa0 ?_Xlen@?$vector@UWorkshopFile_00415d60@@V?$allocator@UWorkshopFile_00415d60@@@std@@@std@@KAXXZ
+0x00416d70 ??$_Umove@PAUWorkshopFile_00415d60@@@?$vector@UWorkshopFile_00415d60@@V?$allocator@UWorkshopFile_00415d60@@@std@@@std@@IAEPAUWorkshopFile_00415d60@@PAU2@00@Z
+0x00416f70 ??$_Uninit_copy@PAUWorkshopFile_00415d60@@PAU1@V?$allocator@UWorkshopFile_00415d60@@@std@@@std@@YAPAUWorkshopFile_00415d60@@PAU1@00AAV?$allocator@UWorkshopFile_00415d60@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
 0x004168f0 ?FreeBlock_004168f0@@YAXPAX@Z
 0x00416bf0 ?FillNew_00416bf0@@YAXPAUWorkshopFile_00415d60@@IABU1@AAV?$allocator@UWorkshopFile_00415d60@@@std@@@Z
 0x00416ef0 ?CopyBackward_00416ef0@@YAPAUWorkshopFile_00415d60@@PAU1@00Urandom_access_iterator_tag@std@@U_Nonscalar_ptr_iterator_tag@3@U_Range_checked_iterator_tag@3@@Z
+0x00414c10 ?SyncSubscribedMods_00414c10@@YAHPB_K0@Z
 0x00889db0 __chkstk
 0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
 0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
@@ -12,3 +19,7 @@
 0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
 0x00939678 __imp__free
 0x00889ce8 _memcpy
+0x0045e060 ??3@YAXPAX@Z
+0x00416da0 ?Fill_00416da0@@YAXPAUWorkshopFile_00415d60@@0ABU1@@Z
+0x004157a0 ?Reserve_004157a0@@YGXPAVVector_00415d60@@I@Z
+0x00416f30 ?CopyNew_00416f30@@YAPAUWorkshopFile_00415d60@@V?$_Vector_iterator@UWorkshopFile_00415d60@@V?$allocator@UWorkshopFile_00415d60@@@std@@@std@@0PAU1@U_Nonscalar_ptr_iterator_tag@3@U_Range_checked_iterator_tag@3@@Z

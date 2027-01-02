@@ -1,0 +1,12 @@
+0x004f6a70 ?MakeLine@Ribbon_004f5140@@QAEXPAUHighlights_004f6830@@PAV?$FFastVector@UElem_004e9b00@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_004e9b00@@$00@@@@ABV?$BaseVector@UEdge_0062c830@@$00@@@Z
+0x004f5140 ?GetEdgePoints@Ribbon_004f5140@@QAEXUEdge_0062c830@@PAV?$FStaticVector@UElem_004e9b00@@$03$0A@$0DL@$0A@@@@Z
+0x004d0cf0 ?WrapHex_004f6a70@@YAXPAUHexVector_0060a330@@@Z
+0x00936d80 ??__Fs_kPoints@?3??MakeLine@Ribbon_004f5140@@QAEXPAUHighlights_004f6830@@PAV?$FFastVector@UElem_004e9b00@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_004e9b00@@$00@@@@ABV?$BaseVector@UEdge_0062c830@@$00@@@Z@YAXXZ
+0x00889d93 _atexit
+0x00b7606c ?$S1@?3??MakeLine@Ribbon_004f5140@@QAEXPAUHighlights_004f6830@@PAV?$FFastVector@UElem_004e9b00@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_004e9b00@@$00@@@@ABV?$BaseVector@UEdge_0062c830@@$00@@@Z@4IA
+0x00b76028 ?s_kPoints@?3??MakeLine@Ribbon_004f5140@@QAEXPAUHighlights_004f6830@@PAV?$FFastVector@UElem_004e9b00@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_004e9b00@@$00@@@@ABV?$BaseVector@UEdge_0062c830@@$00@@@Z@4UPoints_004f6a70@@A
+0x004e9bd0 ?GrowSize@?$FFastVector@UElem_004e9b00@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_004e9b00@@$00@@@@QAEXI@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3QBUHexVector_0060a330@@B
+0x0094ee9c ?g_aucOppositeDirection_0094ee9c@@3QBEB
+0x004f5ef0 ?GetNextEdge_004f5ef0@@YA_NUEdge_0062c830@@PAU1@PAVEdgeOrder_004f5ef0@@@Z

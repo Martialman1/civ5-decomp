@@ -1,4 +1,11 @@
-0x0049cd90 ??0Object_0049cd90@@QAE@H@Z
-0x0049ccf0 ??0Base_0049cd90@@QAE@H@Z
 0x0093e4cc ??_7Object_0049cd90@@6B@
 0x0045e0a0 ??2@YAPAXI@Z
+0x0049cd90 ??0Object_0049cd90@@QAE@_N@Z
+0x0049ccf0 ??0Base_0049cd90@@QAE@_N@Z
+0x0049bac0 ??1Object_0049cd90@@UAE@XZ
+0x0045e060 ??3@YAXPAX@Z
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z

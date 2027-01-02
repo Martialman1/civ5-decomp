@@ -1,0 +1,14 @@
+0x00521c50 ?SplitRoad_00521c50@RoadNetwork_0051fc00@@QAEIIIUPoint_00521c50@@PAI@Z
+0x0051fc00 ?UpdateRoad_0051fc00@RoadNetwork_0051fc00@@QAEXIABUInfo_0051fc00@@@Z
+0x00957288 ?g_fNear_00957288@@3MB
+0x005210d0 ?Alloc@Lines_00521180@@QAEIABULine_00521180@@@Z
+0x0051ea90 ?Alloc@Corners_00521180@@QAEIABUCorner_00521180@@@Z
+0x0051dcf0 ??0Handle_0051dcf0@@QAE@IPAPAUSlotPool_0051dcf0@@@Z
+0x0051f3a0 ??$_Advance@UHandle_0051dcf0@@I@std@@YAXAAUHandle_0051dcf0@@IUbidirectional_iterator_tag@0@@Z
+0x00521600 ?InsertRange@Points_005203d0@@QAEXUHandle_0051dcf0@@00@Z
+0x00521700 ?RemoveRange@Points_005203d0@@QAE?AUHandle_0051dcf0@@U2@0@Z
+0x005213e0 ?AddFirstPoint_005213e0@@YAXPAULine_00521180@@UVector2_00521180@@M@Z
+0x00520c20 ?AddPoint_00521180@@YAXPAULine_00521180@@UVector2_00521180@@M@Z
+0x0051aca0 ?Find@HandleSet_0051aca0@@QBE?AUHandle_0051aca0@@I@Z
+0x0051ac10 ?Remove@IdList_0051ac10@@QAE_NI@Z
+0x0095728c __real@3b83126f

@@ -1,0 +1,15 @@
+0x005c76d0 ?SetTime@Effects_005c76d0@@QAEXEMM@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00855300 ?Find@Table_00855300@@QBEHIHH@Z
+0x004db3a0 ?Follow@Item_005c76d0@@QAE_NMPBUStep_005c76d0@@I@Z
+0x0084d8d0 ?GetItem@Trees_005c76d0@@QAEPAUItem_005c76d0@@I@Z
+0x00850e90 ?HasEntries@Model_005c76d0@@QBE_NXZ
+0x00476b80 ?Contains@TempHeap_005c76d0@@QBEHPAX@Z
+0x00476b30 ?Release@TempHeap_005c76d0@@QAEXPAX@Z
+0x004769c0 ?GetTempHeap_005c76d0@@YAPAVTempHeap_005c76d0@@XZ
+0x005c73f0 ?GetNode_005c73f0@@YAHE@Z
+0x00836460 ?Fill@Buffer_005c76d0@@QAEXD@Z
+0x00836320 ?SetValues@Buffer_005c76d0@@QAEXPAPAHI@Z
+0x0083a0c0 ?Setup@Buffer_005c76d0@@QAEHPAVModel_005c76d0@@@Z
+0x005c75f0 ?GrowSize@?$FFastVector@UElem_005c75f0@@$00$0DG@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x005c74d0 ?SetSize@?$FFastVector@UElem_005c7480@@$00$0DG@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z

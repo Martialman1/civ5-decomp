@@ -1,0 +1,10 @@
+0x00447bd0 ?GetName@NameSource_00447bd0@@QAE?AVString_00422650@@XZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x060274c8 ?g_empty_00435a30@@3DA
+0x00422d30 ??4String_00422d30@@QAEAAV0@ABV0@@Z
+0x0040a6b0 ??1String_00422650@@QAE@XZ
+0x0043a680 ?GetUserName@Host_0042d3d0@@QAE?AVString_0040a570@@H_N@Z
+0x060273e8 ?g_pkHost_0042d3d0@@3PAVHost_0042d3d0@@A
+0x00939678 __imp__free
+0x00939648 __imp__ldiv
+0x060274bc _s_kEmpty_0040a570

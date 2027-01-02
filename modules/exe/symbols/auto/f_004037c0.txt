@@ -1,0 +1,2 @@
+0x004037c0 ?PropagateOwn_004037c0@Scheduler_004037c0@internal@tbb@@QAEXXZ
+0x00402670 ?LockByte_004037c0@@YAIAAE@Z

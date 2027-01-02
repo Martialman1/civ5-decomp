@@ -1,0 +1,8 @@
+0x00435920 ?Make@SessionMaker_00435920@@QAEPAXHHH@Z
+0x00432960 ??0LocalSession_00435920@@QAE@HHH@Z
+0x004361d0 ??0LobbySession_00435920@@QAE@HHH@Z
+0x00429de0 ??0NetSession_00435920@@QAE@HHH@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x0093967c __imp__malloc

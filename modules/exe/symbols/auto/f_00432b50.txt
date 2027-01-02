@@ -37,3 +37,4 @@
 0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
 0x004671a0 ?Allocate@FSmallBlockAllocator@@QAEPAXXZ
 0x06027a44 ?g_bAllocationFailed_06027a44@@3_NA
+0x00432b50 ?Update@Search_00432b50@@QAEXXZ

@@ -1,7 +1,4 @@
 // c5d-cflags: -/EHsc +/GS-
-// c5d-review: ~Name and InsertRange have a local that is never read. The original has 8-byte aligned frames there with
-// nothing in them that needs one, so its code has some aligned local that the compiler dropped; these stand for it.
-// c5d-review: the linker comment at the end gives InsertRange its ordinary arguments, as in the original.
 // The names of the kinds of memory that FireWorks counts: each has a number and a name, and can have a list of
 // numbered names below it.
 #include "FSmallObjectFree_0045dc20.h"
@@ -274,10 +271,6 @@ void MemoryNames_00473f90::SetDefaultNames()
     SetName(2, 1, "Not FNEW");
 }
 
-Name_00473f90::~Name_00473f90()
-{
-    __declspec(align(8)) int iUnused = 0;
-}
 
 Value_00472330::Value_00472330(const Value_00472330& kOther)
     : m_iId(kOther.m_iId), m_kText(kOther.m_kText), m_kNames(kOther.m_kNames)
@@ -294,12 +287,6 @@ void __stdcall List_00473f90<T>::Insert(Iterator kWhere, const T& kValue)
     Next(Prev(pkNew)) = pkNew;
 }
 
-template <class T>
-void __stdcall List_00473f90<T>::InsertRange(List_00473f90* pkThis, Iterator kWhere, Node* pkFirst, Node* pkLast)
-{
-    __declspec(align(8)) int iUnused = 0;
-    pkThis->InsertNodes(kWhere, pkFirst, pkLast);
-}
 
 template <class T>
 void List_00473f90<T>::_Incsize(unsigned int uiCount)
@@ -311,4 +298,4 @@ void List_00473f90<T>::_Incsize(unsigned int uiCount)
     }
     m_uiSize += uiCount;
 }
-#pragma comment(linker, "/include:?InsertRange@?$List_00473f90@UName_00473f90@@@@SGXPAV1@UIterator@1@PAUNode@1@2@Z")
+

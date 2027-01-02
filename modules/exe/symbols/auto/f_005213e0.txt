@@ -1,0 +1,7 @@
+0x005213e0 ?AddFirstPoint_005213e0@@YAXPAULine_00521180@@UVector2_00521180@@M@Z
+0x005203d0 ?Add@Points_005203d0@@QAEIABUPair8_0060ead0@@@Z
+0x00520f30 ?AddFirst@Points_005203d0@@QAEIABUPair8_0060ead0@@@Z
+0x0051dc90 ?Next@BlockIterator_0051dc90@@QAEAAV1@XZ
+0x0051dcf0 ??0Handle_0051dcf0@@QAE@IPAPAUSlotPool_0051dcf0@@@Z
+0x0051e7b0 ?GetFirst@PoolRef_0051e7b0@@QAE?AUHandle_0051dcf0@@XZ
+0x0051c0b0 ?GetDistanceSquared_0051c0b0@Segment_0051bf30@@QBEMABUVec2_0051bf30@@@Z

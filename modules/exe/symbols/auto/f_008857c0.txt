@@ -1,0 +1,5 @@
+0x008857c0 ?PickRandomWeight@Effect_008857c0@@QAEXXZ
+0x004603a0 ?NextScaled@RandomGenerator_004603a0@@QAEII@Z
+0x00885550 ?GetGlobal_00ca18c0@@YAPAHXZ
+0x008749d0 ?HasFlag@Class_0090e9f0@@QAEDH@Z
+0x009d331c ?g_fHalf_00885570@@3MB

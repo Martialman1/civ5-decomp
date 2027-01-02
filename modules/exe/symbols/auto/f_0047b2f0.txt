@@ -52,3 +52,14 @@
 0x00a1a99c ??_C@_0BG@JPKHCHFI@expected?5element?5name?$AA@
 0x00a1a9b4 ??_C@_0L@IODOAAFE@expected?5?$DO?$AA@
 0x00a1ab00 ?g_aucNodeName_00a1ab00@@3QBEB
+0x0040a6b0 ?ReleaseWithCall@FStringA_0047b2f0@@QAEXXZ
+0x00461c10 ?Open@PackedFile_0047b2f0@@QAEHPBDHHH@Z
+0x00464ce0 ??0Buffer_0047b2f0@@QAE@AAUWideText_0047b2f0@@@Z
+0x004678b0 ??1TextFile_0047b2f0@@UAE@XZ
+0x00467960 ?Close@TextFile_0047b2f0@@QAEHXZ
+0x00483b00 ?WriteText@TextFile_0047b2f0@@QAEHABVFStringA_0047b2f0@@@Z
+0x009f839c ??_C@_0M@JAFIFLLF@?4?4?2FXml?4cpp?$AA@
+0x009f83a8 ??_C@_0BF@HNBBIJLC@Writing?5FXmlDocument?$AA@
+0x00a1a3b4 ??_7FileBase_0047b2f0@@6B@
+0x00a1a5d0 ??_7TextFile_0047b2f0@@6B@
+0x00479cd0 ?Save@XmlDocument_00479720@@QAE_NPBD@Z

@@ -1,5 +1,4 @@
 // c5d-cflags: +/Oy- +/GS- -/EHsc
-// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: UseNumbers only makes the compiler count more temporaries, which decides the order of operands.
 // c5d-review: volatile is on a flag that another thread changes and on the count of changes.
 // c5d-review: AllocateTexts_004197c0, GrowTexts_00419700, CopyJob_00417b80 and the thread's constructor are __declspec(noinline)
@@ -201,8 +200,6 @@ public:
     // Installs the downloaded mods in the background.
     // src: GUESS (confidence: medium) [0x0040f7f0]
     bool InstallMods_0040f7f0();
-    // src: GUESS (confidence: low)
-    bool Draft_0040f7f0();
 
     int m_i00;                          // src: GUESS (confidence: low)
     Folders_0040f110 m_kFolders;        // src: GUESS (confidence: low)
@@ -481,7 +478,7 @@ __forceinline void UseNumbers_0040f7f0(int i)
 }
 
 // src: GUESS (confidence: medium) [0x0040f7f0]
-bool ModFolders_0040f2b0::Draft_0040f7f0()
+bool ModFolders_0040f2b0::InstallMods_0040f7f0()
 {
     UseNumbers_0040f7f0(m_i00);
     UseNumbers_0040f7f0(m_i00);
@@ -542,4 +539,3 @@ bool ModFolders_0040f2b0::Draft_0040f7f0()
     m_bChanged = false;
     return true;
 }
-#pragma comment(linker, "/include:?Draft_0040f7f0@ModFolders_0040f2b0@@QAE_NXZ")

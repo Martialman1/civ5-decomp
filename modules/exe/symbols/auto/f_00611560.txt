@@ -1,0 +1,16 @@
+0x00611560 ?EmitLoops@Outlines_00611a50@@AAEXPAUPool_00611a50@@UHex_0060edb0@@@Z
+0x0060f3e0 ?GetCenter_0060f3e0@@YA?AUVec2_0060f3e0@@UIterator_0060f3e0@@0@Z
+0x004f3560 ?IsOnMap@MapView_004f3560@@QBE_NABUHex_004f3560@@@Z
+0x0060edb0 ?Get@Grid_0060edb0@@QBEAAUEntry_0060edb0@@ABUHex_0060edb0@@@Z
+0x0060f8f0 ?RemoveFace@Nodes_00611470@@QAEXI@Z
+0x0060f120 ?Unlink@Map_0060faf0@@AAEXIH@Z
+0x0060eb60 ?Free@?$FFastAllocator@UNode_0060eb60@@@@QAEXI@Z
+0x0060eb30 ?IsUsed_0060eb30@Pool_00611a50@@QBE_NI@Z
+0x0060ebe0 ?LinkNode@PoolHost_00610c10@@QAEXII@Z
+0x00611470 ?Draw@Nodes_00611470@@QAEXHIABUHexVector_004c0190@@H@Z
+0x004c0200 ?RoundHexes_004c0200@@YAPAUHexPoint_004c0200@@PAU1@PBU1@I@Z
+0x0080e742 _D3DXVec4Transform@12
+0x00c16574 ?g_pkMapper_00c16574@@3PAVScreenMapper_00789580@@A
+0x00c165a0 ?g_kScreenMatrix_0050d010@@3UD3DXMATRIX@@A
+0x00889fb0 __alloca_probe_16
+0x00889ce2 _memset

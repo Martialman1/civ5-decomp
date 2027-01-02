@@ -1,0 +1,10 @@
+0x00432370 ?SwapPlayers@Lobby_007cbdc0@@SGXPAV1@HH@Z
+0x004324b0 ?SwapSeats@Lobby_007cbdc0@@QAEXHH@Z
+0x004322d0 ?Use_00446f90@@YGXH@Z
+0x00432660 ?GetSession@Lobby_00431650@@QAEPAVFNetSession_004455a0@@XZ
+0x0042f0a0 ?GetOrAdd@HashMap_0042f0a0@@QAEAAHABH@Z
+0x060273e8 ?g_pkHost_0042d3d0@@3PAVHost_0042d3d0@@A
+0x004326b0 ?erase@?$_Hash@V?$_Hmap_traits@HPAUItem_0043a3f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@std@@$0A@@stdext@@@stdext@@QAEIABH@Z
+0x00432700 ?erase@?$_Hash@V?$_Hmap_traits@HPAUItem_0043a3f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@2@@std@@V?$_Const_iterator@$0A@@45@0@Z
+0x0043d270 ?equal_range@?$_Hash@V?$_Hmap_traits@HPAUItem_0043a3f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AU?$pair@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@2@@std@@V123@@std@@ABH@Z
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAUItem_0043a3f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@2@@std@@ABH@Z

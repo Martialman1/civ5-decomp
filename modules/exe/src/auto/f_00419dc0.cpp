@@ -1,14 +1,11 @@
 // c5d-cflags: -/EHsc +/GS- -/Oy +/Oy-
-// c5d-review: #pragma comment keeps a function, which only other files calls.
 // c5d-review: some helpers are __forceinline or __declspec(noinline), because the original has them in place or as calls.
 // std::map's or std::set's erase of one element (VC9), written out by hand because of its calling convention: takes the node out,
 // rebalances the tree and frees the node.
 #include <stdlib.h>
 #include <string>
 
-// Gives a block back to the small-block allocator; false if it isn't one of its blocks. The game's operator delete.
-// src: GUESS (confidence: medium) [0x0045dc20]
-bool TryFreeSmallObject_0045dc20(void* pBlock);
+#include "FSmallObjectFree_0045dc20.h"
 
 // The library's out_of_range.
 // src: GUESS (confidence: low)
@@ -269,10 +266,9 @@ Iterator_00419dc0 __stdcall Tree_00419dc0::Erase(Iterator_00419dc0 kWhere)
     }
 
     pkErased->m_kValue.~Value_00419dc0();
-    if (!TryFreeSmallObject_0045dc20(pkErased))
+    if (!TryFreeForced_0045dc20(pkErased))
         free(pkErased);
     if (0 < m_uiSize)
         --m_uiSize;
     return kWhere;
 }
-#pragma comment(linker, "/include:?Erase@Tree_00419dc0@@QAG?AUIterator_00419dc0@@U2@@Z")

@@ -14,3 +14,8 @@
 0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
 0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
 0x00939678 __imp__free
+0x00414490 ?InsertN_00414490@@YGXPAVVector_00414490@@V?$_Vector_const_iterator@USubscription_00413e50@@V?$allocator@USubscription_00413e50@@@std@@@std@@IABUSubscription_00413e50@@@Z
+0x004148a0 ??$_Fill@PAUSubscription_00413e50@@U1@@std@@YAXPAUSubscription_00413e50@@0ABU1@@Z
+0x00414280 ?push_back@?$vector@USubscription_00413e50@@V?$allocator@USubscription_00413e50@@@std@@@std@@QAEXABUSubscription_00413e50@@@Z
+0x004148a0 ??$fill@PAUSubscription_00413e50@@U1@@std@@YAXPAUSubscription_00413e50@@0ABU1@@Z
+0x004143b0 ?insert@?$vector@USubscription_00413e50@@V?$allocator@USubscription_00413e50@@@std@@@std@@QAE?AV?$_Vector_iterator@USubscription_00413e50@@V?$allocator@USubscription_00413e50@@@std@@@2@V?$_Vector_const_iterator@USubscription_00413e50@@V?$allocator@USubscription_00413e50@@@std@@@2@ABUSubscription_00413e50@@@Z

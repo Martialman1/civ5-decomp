@@ -1,0 +1,4 @@
+0x0092a150 ??__Eg_kSlots_01893958@@YAXXZ
+0x00937310 ??__Fg_kSlots_01893958@@YAXXZ
+0x00889d93 _atexit
+0x01893958 ?g_kSlots_01893958@@3UStaticSlots_0092a150@@A

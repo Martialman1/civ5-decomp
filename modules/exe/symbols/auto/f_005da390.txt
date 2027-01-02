@@ -1,0 +1,6 @@
+0x005da390 ?Prepare_005da390@Map_005d7490@@QAEXXZ
+0x005cc5c0 ?GetPosition@UnitMove_005cc5c0@@QBEXAAUCoord_004b68e0@@0AAM@Z
+0x005d3270 ??AMap_005d3270@@QAEAAUValue_005d3270@@ABH@Z
+0x00c4fed0 ?g_kTable_00c4fed0@@3VTable_005da390@@A
+0x005d7590 ?GrowSize@?$FFastVector@UElem_005d7590@@$00$0BF@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005d7590@@$00@@@@QAEXI@Z
+0x005d5920 ?Fill_005d5920@@YAXPAURecord_005d5920@@PBUSource_005d5920@@@Z

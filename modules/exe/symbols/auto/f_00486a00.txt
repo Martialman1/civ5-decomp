@@ -1,0 +1,6 @@
+0x00486a00 ?Open@Opener_00486a00@@UAEPAVFFile@@PB_WHII@Z
+0x00461b30 ??0FFile@@QAE@PB_WHII@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x0093967c __imp__malloc

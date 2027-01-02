@@ -1,0 +1,11 @@
+0x00433b60 ?ConnectionAttempt@FLANLobby_00433b60@@QAEHHPBDI@Z
+0x0043bac0 ?ReadPlayer_0043bac0@@YAXPAUPlayerData_00424040@@AAVStream_00424040@@@Z
+0x0043bb20 ??5@YAAAVStream_00424040@@AAV0@AAY0EA@D@Z
+0x00a18898 ??_C@_0EL@FDHKBMEM@FLANLobby?3?3ConnectionAttempt?0?5un@
+0x00a188e8 ??_C@_0GO@KLDDDMPJ@FLANLobby?3?3ConnectionAttempt?0?5In@
+0x00a18958 ??_C@_0DI@KIKFLBHK@FLANLobby?3?3ConnectionAttempt?0?5cl@
+0x00a18990 ??_C@_0EB@IPKKDHEK@FLANLobby?3?3ConnectionAttempt?0?5cl@
+0x0047e320 ??0InputStream_00433b60@@QAE@HPBD@Z
+0x0047e450 ??1InputStream_00433b60@@QAE@XZ
+0x004795d0 ?Read32@Stream_00424040@@QAEXPAX@Z
+0x00a1b438 ??_7Stream_00424040@@6B@

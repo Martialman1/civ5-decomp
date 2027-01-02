@@ -1,0 +1,5 @@
+0x0041ae90 ?DeletingDestructor@ArchiveReader_0041ae90@@QAEPAXI@Z
+0x00a173e4 ??_7ArchiveReader_0041ae90@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0041afe0 ?Close@ArchiveReader_0041aed0@@QAE_NXZ
+0x00939678 __imp__free

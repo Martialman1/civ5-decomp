@@ -1,3 +1,4 @@
+0x00426410 ?Handle@NetPeerInfo_00426380@@QAEXPAVNet_00426a40@@@Z
 0x004226d0 ?GetHostText@Base_004224e0@@QBE?AVHostText_00426410@@XZ
 0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
 0x060274c8 ?g_empty_00435a30@@3DA
@@ -8,9 +9,11 @@
 0x00422d90 ??YString_00422d30@@QAEAAV0@ABV0@@Z
 0x0040a570 ??0Text_00426410@@QAE@ABV0@@Z
 0x004218f0 ??0Text_00426410@@QAE@PBD@Z
+0x00422270 ??0Base_004224e0@@QAE@ABVString_0045e860@@@Z
 0x00422990 ?IsNone@Base_004224e0@@QBE_NXZ
 0x0043b770 ?find@?$_Tree@V?$_Tmap_traits@HPAUPlayer_004294d0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHPAUPlayer_004294d0@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@ABH@Z
 0x060273e8 ?g_pkHost_0042d3d0@@3PAVHost_0042d3d0@@A
+0x0043bf60 ?Add@EventQueue_0043c030@@QAEXH_NABVFStringA@@1PBXI@Z
 0x00939678 __imp__free
 0x00939a60 __imp__ntohs@4
 0x00939a18 __imp__inet_ntoa@4

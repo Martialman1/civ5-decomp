@@ -538,77 +538,6 @@ bool FileExists_006799f0(const wchar_t* szFile)
     return GetFileAttributesW(strFile.m_szText) != INVALID_FILE_ATTRIBUTES;
 }
 
-// Deletes a file; gives 1 if that failed.
-// src: GUESS (confidence: medium) [0x0046d990]
-int DeleteFile_0046d990(const char* szFile)
-{
-    FStringA_0046ccc0 strPath;
-    FStringAFixedBuffer<MAX_PATH> kPathBuffer(strPath);
-    FStringA_0046ccc0 strDrive;
-    FStringAFixedBuffer<MAX_PATH> kDriveBuffer(strDrive);
-    strPath = szFile;
-    strPath.Replace('/', '\\');
-    strPath.ExtractDriveLetter(strDrive);
-    int iError;
-    if (DeleteFileA(strPath))
-        iError = 0;
-    else
-    {
-        ReportLastError_0048f9b0(g_szFile_009f8e90, 0x957, 0);
-        iError = 1;
-    }
-    if (g_pkFileWatcher_060274f0 && iError)
-        g_pkFileWatcher_060274f0->Notify(1, 0, szFile, iError);
-    return iError;
-}
-
-// src: GUESS (confidence: medium) [0x0046db20]
-int DeleteFileWide_0046db20(const wchar_t* szFile);
-
-// src: GUESS (confidence: medium) [0x0046dc00]
-int MoveFileWide_0046dc00(const wchar_t* szFrom, const wchar_t* szTo)
-{
-    String_00464ce0 strFrom;
-    Buffer_00464ce0 kFromBuffer(strFrom);
-    String_00464ce0 strTo;
-    Buffer_00464ce0 kToBuffer(strTo);
-    strFrom = szFrom;
-    strFrom.Replace(L'/', L'\\');
-    strTo = szTo;
-    strTo.Replace(L'/', L'\\');
-    int iError;
-    if (MoveFileW(strFrom.m_szText, strTo.m_szText))
-        iError = 0;
-    else
-    {
-        ReportLastError_0048f9b0(g_szFile_009f8ec0, 0xa48, 0);
-        iError = 1;
-    }
-    return iError;
-}
-
-// src: GUESS (confidence: medium) [0x0046dd30]
-int CopyFileWide_0046dd30(const wchar_t* szFrom, const wchar_t* szTo, bool bOverwrite)
-{
-    String_00464ce0 strFrom;
-    Buffer_00464ce0 kFromBuffer(strFrom);
-    String_00464ce0 strTo;
-    Buffer_00464ce0 kToBuffer(strTo);
-    strFrom = szFrom;
-    strFrom.Replace(L'/', L'\\');
-    strTo = szTo;
-    strTo.Replace(L'/', L'\\');
-    int iError;
-    if (CopyFileW(strFrom.m_szText, strTo.m_szText, !bOverwrite))
-        iError = 0;
-    else
-    {
-        ReportLastError_0048f9b0(g_szFile_009f8ee0, 0xa83, 0);
-        iError = 1;
-    }
-    return iError;
-}
-
 // Tells the watcher, if there is one, about a file that could not be found.
 // src: GUESS (confidence: low) [0x0046e010]
 void ReportMissing_0046e010(const char* szFile)
@@ -680,8 +609,4 @@ int __cdecl FileWatcher_00490bf0::Notify(int iEvent, File_0046ccc0* pkFile, ...)
 #pragma comment(linker, "/include:?Read@File_0046ccc0@@UAEHPAXI@Z")
 #pragma comment(linker, "/include:?Write@File_0046ccc0@@UAEHPBXI@Z")
 #pragma comment(linker, "/include:?FileExists_006799f0@@YA_NPB_W@Z")
-#pragma comment(linker, "/include:?DeleteFile_0046d990@@YAHPBD@Z")
-#pragma comment(linker, "/include:?DeleteFileWide_0046db20@@YAHPB_W@Z")
-#pragma comment(linker, "/include:?MoveFileWide_0046dc00@@YAHPB_W0@Z")
-#pragma comment(linker, "/include:?CopyFileWide_0046dd30@@YAHPB_W0_N@Z")
 #pragma comment(linker, "/include:?ReportMissing_0046e010@@YAXPBD@Z")

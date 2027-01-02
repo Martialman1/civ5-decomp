@@ -1,0 +1,7 @@
+0x0053e8c0 ?Finish@Table_0053e920@@AAEXH@Z
+0x004769c0 _GetTempHeap
+0x00c16524 ?g_pending_00c16524@@3HA
+0x0053bd60 ?Load@IceSettings_0053bd60@@QAE_NPBD@Z
+0x0053e0c0 ?Build_0053e0c0@Overlay_0053e0c0@@QAEXPAUSource_0053e0c0@@PBUParams_0053e0c0@@@Z
+0x00958520 ??_C@_0BA@KBKPCLNI@IceSettings?4xml?$AA@
+0x0095850c ??_C@_0BE@BOFKAHIB@IceSettings_Low?4xml?$AA@

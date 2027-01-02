@@ -228,7 +228,7 @@ struct Record_004342f0
     TextMap_004342f0 m_kTexts;  // src: GUESS (confidence: medium)
 
 protected:
-    Record_004342f0() {}
+    Record_004342f0() : m_i00(0), m_i04(0) {}
 };
 // An empty record, made in place.
 // src: GUESS (confidence: low)
@@ -236,8 +236,6 @@ struct Record_00432b50 : public Record_004342f0
 {
     __forceinline Record_00432b50()
     {
-        m_i00 = 0;
-        m_i04 = 0;
         Node_004342f0* pkNode = Allocate();
         if (&pkNode->m_pkLeft)
             pkNode->m_pkLeft = 0;

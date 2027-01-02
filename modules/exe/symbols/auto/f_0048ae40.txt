@@ -1,0 +1,7 @@
+0x0048ae40 ?DeletingDestructor@ItemList_0048ae40@@QAEPAXI@Z
+0x0048b230 ?DeleteAll@ItemList_0048ae40@@QAEXXZ
+0x00a1b718 ??_7ItemList_0048ae40@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939764 __imp___aligned_free
+0x00939678 __imp__free
+0x00939800 __imp__memmove_s

@@ -1,0 +1,9 @@
+0x0048bd50 ?Unregister@Object_0048bd50@@QAEXH@Z
+0x0048c000 ?EraseRange@Pointers_0048bd50@@QAG?AUWhere_0048bd50@@PAH0@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0048c1b0 ?_Hashval@?$_Hash@V?$_Hmap_traits@HPAVItem_0048bd50@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$Alloc_0048bd50@U?$pair@$$CBHPAVItem_0048bd50@@@std@@@@$0A@@stdext@@@stdext@@IBEIABH@Z
+0x0048c0b0 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAVItem_0048bd50@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$Alloc_0048bd50@U?$pair@$$CBHPAVItem_0048bd50@@@std@@@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAVItem_0048bd50@@@std@@V?$Alloc_0048bd50@U?$pair@$$CBHPAVItem_0048bd50@@@std@@@@@std@@ABH@Z
+0x0048bf80 ?erase@?$_Hash@V?$_Hmap_traits@HPAVItem_0048bd50@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$Alloc_0048bd50@U?$pair@$$CBHPAVItem_0048bd50@@@std@@@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAVItem_0048bd50@@@std@@V?$Alloc_0048bd50@U?$pair@$$CBHPAVItem_0048bd50@@@std@@@@@std@@V?$_Const_iterator@$0A@@45@@Z
+0x0048c560 ??$remove@V?$_Vector_iterator@PAVItem_0048bd50@@V?$Alloc_0048bd50@PAVItem_0048bd50@@@@@std@@PAVItem_0048bd50@@@std@@YA?AV?$_Vector_iterator@PAVItem_0048bd50@@V?$Alloc_0048bd50@PAVItem_0048bd50@@@@@0@V10@0ABQAVItem_0048bd50@@@Z
+0x0048c650 ??$_Remove_copy@V?$_Vector_iterator@PAVItem_0048bd50@@V?$Alloc_0048bd50@PAVItem_0048bd50@@@@@std@@V12@PAVItem_0048bd50@@@std@@YA?AV?$_Vector_iterator@PAVItem_0048bd50@@V?$Alloc_0048bd50@PAVItem_0048bd50@@@@@0@V10@00ABQAVItem_0048bd50@@U_Range_checked_iterator_tag@0@@Z
+0x00939764 __imp___aligned_free

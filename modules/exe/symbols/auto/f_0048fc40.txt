@@ -1,0 +1,7 @@
+0x0048fc40 ?GetUserAtComputer_0048fc40@@YA_NPAD@Z
+0x009f65f8 ??_C@_0N@MBELDG@?4?4?2FUser?4cpp?$AA@
+0x009f6608 ??_C@_0N@MOJLFKPB@FGetUserName?$AA@
+0x0048f9b0 ?ReportLastError_0048f9b0@@YAXPBDH0@Z
+0x009393d8 __imp__GetComputerNameA@8
+0x00939008 __imp__GetUserNameA@8
+0x00939680 __imp__strnlen

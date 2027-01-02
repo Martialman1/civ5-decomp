@@ -1,0 +1,15 @@
+0x00408d50 ?CreateUserData@Mods_007b46f0@@SG_NPAV1@PBDH@Z
+0x004096f0 ?FindItem@Map_00409890@@QAG?AV?$_Iterator@$0A@@?$list@UItem_00409890@@V?$allocator@UItem_00409890@@@std@@@std@@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x0093912c __imp_??0Results@Database@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939084 __imp_??1Results@Database@@UAE@XZ
+0x00939038 __imp_?Bind@Results@Database@@QAE_NHH@Z
+0x0093904c __imp_?Bind@Results@Database@@QAE_NHPBDH_N@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x00939050 __imp_?GetInt@Results@Database@@QAEHH@Z
+0x00939078 __imp_?GetText@Results@Database@@QAEPBDH@Z
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x00a159d0 ?g_szEvent_00a159d0@@3QBDB
+0x00a15ae0 ??_C@_0LF@CFBBCBBP@SELECT?5ModID?0?5Mods?4Version?0?5ModA@

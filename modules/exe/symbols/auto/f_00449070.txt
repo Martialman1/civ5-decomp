@@ -45,9 +45,12 @@
 0x0044b9e0 ??$AllocateArray_0044b9e0@USteamPacket_00449070@@@@YAPAUSteamPacket_00449070@@IPAU0@@Z
 0x0044ba60 ??$AllocateArray_0044b9e0@USteamId_0043b1d0@@@@YAPAUSteamId_0043b1d0@@IPAU0@@Z
 0x0044a7c0 ?_Insert_n@?$vector@EV?$VectorAllocator_00449070@E@@@std@@IAEXV?$_Vector_const_iterator@EV?$VectorAllocator_00449070@E@@@2@IABE@Z
+0x0044a950 ?_Insert_n@?$vector@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@std@@IAEXV?$_Vector_const_iterator@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@2@IABUSteamPacket_00449070@@@Z
 0x0044b3b0 ?_Insert_n@?$vector@USteamId_0043b1d0@@V?$VectorAllocator_00449070@USteamId_0043b1d0@@@@@std@@IAEXV?$_Vector_const_iterator@USteamId_0043b1d0@@V?$VectorAllocator_00449070@USteamId_0043b1d0@@@@@2@IABUSteamId_0043b1d0@@@Z
+0x0044a050 ?push_back@?$vector@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@std@@QAEXABUSteamPacket_00449070@@@Z
 0x0044bd50 ??$_Insert@PBE@?$vector@EV?$VectorAllocator_00449070@E@@@std@@QAEXV?$_Vector_const_iterator@EV?$VectorAllocator_00449070@E@@@1@PBE1Uforward_iterator_tag@1@@Z
 0x0044b560 ??0?$vector@EV?$VectorAllocator_00449070@E@@@std@@QAE@ABV01@@Z
+0x00449fd0 ??0?$vector@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@std@@QAE@ABV01@@Z
 0x0044a3f0 ??0?$vector@USteamId_0043b1d0@@V?$VectorAllocator_00449070@USteamId_0043b1d0@@@@@std@@QAE@ABV01@@Z
 0x00449ed0 ??4?$vector@EV?$VectorAllocator_00449070@E@@@std@@QAEAAV01@ABV01@@Z
 0x00449e90 ??1SteamPacket_00449070@@QAE@XZ
@@ -55,6 +58,7 @@
 0x00443580 ?_Tidy@?$vector@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@std@@IAEXXZ
 0x0044bbe0 ??$_Copy_opt@PAUSteamPacket_00449070@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAUSteamPacket_00449070@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
 0x0044b9b0 ??$_Umove@PAUSteamPacket_00449070@@@?$vector@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@std@@IAEPAUSteamPacket_00449070@@PAU2@00@Z
+0x0044bc70 ??$_Fill@PAUSteamPacket_00449070@@U1@@std@@YAXPAUSteamPacket_00449070@@0ABU1@@Z
 0x0044bd00 ??$_Copy_backward_opt@PAUSteamPacket_00449070@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAUSteamPacket_00449070@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
 0x0044a470 ?_Buy@?$vector@EV?$VectorAllocator_00449070@E@@@std@@IAE_NI@Z
 0x0044a4c0 ?_Ufill@?$vector@EV?$VectorAllocator_00449070@E@@@std@@IAEPAEPAEIABE@Z
@@ -94,6 +98,7 @@
 0x00a13e7c ??_7exception@stdext@@6B@
 0x00a14224 ??_7bad_alloc@stdext@@6B@
 0x004168f0 ?deallocate@?$VectorAllocator_00449070@USteamId_0043b1d0@@@@QAEXPAUSteamId_0043b1d0@@I@Z
+0x0044a4f0 ?insert@?$vector@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@std@@QAE?AV?$_Vector_iterator@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@2@V?$_Vector_const_iterator@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@2@ABUSteamPacket_00449070@@@Z
 0x0044a560 ??R?$less@USteamId_0043b1d0@@@std@@QBE_NABUSteamId_0043b1d0@@0@Z
 0x0044abd0 ?_Eqrange@?$_Tree@V?$_Tset_traits@USteamId_0043b1d0@@U?$less@USteamId_0043b1d0@@@std@@V?$Allocator_0043b1d0@USteamId_0043b1d0@@@@$0A@@std@@@std@@IAE?AU?$pair@Viterator@?$_Tree@V?$_Tset_traits@USteamId_0043b1d0@@U?$less@USteamId_0043b1d0@@@std@@V?$Allocator_0043b1d0@USteamId_0043b1d0@@@@$0A@@std@@@std@@V123@@2@ABUSteamId_0043b1d0@@@Z
 0x0044b300 ?_Eqrange@?$_Tree@V?$_Tmap_traits@USteamId_0043b1d0@@UPing_00449070@@U?$less@USteamId_0043b1d0@@@std@@V?$Allocator_0043b1d0@U?$pair@$$CBUSteamId_0043b1d0@@UPing_00449070@@@std@@@@$0A@@std@@@std@@IAE?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@USteamId_0043b1d0@@UPing_00449070@@U?$less@USteamId_0043b1d0@@@std@@V?$Allocator_0043b1d0@U?$pair@$$CBUSteamId_0043b1d0@@UPing_00449070@@@std@@@@$0A@@std@@@std@@V123@@2@ABUSteamId_0043b1d0@@@Z
@@ -117,3 +122,4 @@
 0x0044bc30 ??$_Uninit_fill_n@PAUSteamPacket_00449070@@IU1@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@std@@YAXPAUSteamPacket_00449070@@IABU1@AAV?$VectorAllocator_00449070@USteamPacket_00449070@@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
 0x00a1a89c ?g_apfn_00a1a89c@@3QBQAXB
 0x004168f0 ?deallocate@?$VectorAllocator_00449070@USteamPacket_00449070@@@@QAEXPAUSteamPacket_00449070@@I@Z
+0x0044bcb0 ??$_Uninit_copy@V?$_Vector_const_iterator@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@std@@PAUSteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@std@@YAPAUSteamPacket_00449070@@V?$_Vector_const_iterator@USteamPacket_00449070@@V?$VectorAllocator_00449070@USteamPacket_00449070@@@@@0@0PAU1@AAV?$VectorAllocator_00449070@USteamPacket_00449070@@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

@@ -1,0 +1,7 @@
+0x0043caf0 ?MakeSession_0043caf0@@YAPAVFNetSession_004455a0@@PAVObserver_00444970@@@Z
+0x00444970 ??0FNetSession_004455a0@@QAE@HPAVObserver_00444970@@@Z
+0x060273ec ?g_iNextSession_060273ec@@3HA
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x0093967c __imp__malloc
