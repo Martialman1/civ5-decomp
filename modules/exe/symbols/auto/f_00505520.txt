@@ -1,0 +1,3 @@
+0x00505520 ?BeginFrame@Scene_00505d00@@QAEXPBDMMM@Z
+0x00504db0 ?Begin@Frame_00504db0@@QAEXPBD@Z
+0x00b877a0 ?g_pkJobs_00b877a0@@3PAVScene_00505d00@@A

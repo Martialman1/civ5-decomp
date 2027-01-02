@@ -1,0 +1,9 @@
+0x0062e060 ?AddEnds@RiverLines_0062e060@@QAEXABV?$BaseVector@V?$BaseVector@UEdge_0062e060@@$00@@$0A@@@@Z
+0x0062d8f0 ?GetNextEdge_0062d8f0@@YA_NUEdge_0062e060@@PAU1@PAVWalker_0062e060@@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0080e7d8 _D3DXVec2Normalize@8
+0x00635200 ?Add@Table_00635200@@QAEXABUEdge_0062e060@@PAVPoints_0062e060@@@Z
+0x00635090 ?Insert@Table_00635200@@QAEXABUEdge_0062e060@@PAVPoints_0062e060@@@Z
+0x00a34b88 ?g_kTable_00a34b88@@3VTable_00635200@@A
+0x0062d850 ?push_back@?$FFastVector@UElem_0062c160@@$00$0DC@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0062c160@@$00@@@@QAEIABUElem_0062c160@@@Z
+0x0062c160 ?GrowSize@?$FFastVector@UElem_0062c160@@$00$0DC@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0062c160@@$00@@@@QAEXI@Z

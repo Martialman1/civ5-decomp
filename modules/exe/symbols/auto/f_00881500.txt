@@ -1,0 +1,10 @@
+0x00881500 ?Prepare@Buffer_00881660@@AAEXXZ
+0x00880920 ??$_Remove_copy@V?$_Vector_iterator@HV?$allocator@H@std@@@std@@V12@H@std@@YA?AV?$_Vector_iterator@HV?$allocator@H@std@@@0@V10@00ABHU_Range_checked_iterator_tag@0@@Z
+0x00880c20 ?PopEntry@Owner_00880c20@@QAE_NPAUEntry_00880c20@@@Z
+0x00884390 ?AddBuffer@Sound_008842b0@@QAE_NPAXH@Z
+0x0087f570 ?LowerBound@Table_00881500@@QAE?AUIterator@1@ABH@Z
+0x00880b50 ?Erase@Table_00881500@@QAE?AUIterator@1@U21@@Z
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A
+0x0086c5d0 ?ReleaseBuffer@Manager_0090e9c0@@QAEXPAX@Z
+0x00881140 ?Prepare_00881500@Texture_00881320@@QAEXHH@Z
+0x00939800 __imp__memmove_s

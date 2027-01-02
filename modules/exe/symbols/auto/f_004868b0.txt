@@ -1,0 +1,2 @@
+0x004868b0 ?Delete@Object_004868b0@@W3AEPAXI@Z
+0x004863e0 ?Delete@Object_004868b0@@UAEPAXI@Z

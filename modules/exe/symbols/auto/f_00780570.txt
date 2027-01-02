@@ -1,0 +1,2 @@
+0x00780570 ?StopTracker_00780570@Connection_00781fa0@@QAEXPBD@Z
+0x0077d5c0 ?Erase@PooledList_0077d5c0@@QAEXII@Z

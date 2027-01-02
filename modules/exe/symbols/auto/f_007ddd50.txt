@@ -1,0 +1,9 @@
+0x007ddd50 ?Run@Task_007de030@@AAEXPAUSlot_007de030@@@Z
+0x007dd860 ?Receive_007dd860@SecureSocket_007dc450@@QAEXPBUTimeout_007dc450@@@Z
+0x0088a09e __CxxThrowException@8
+0x009395a4 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939510 __imp_??A?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAADU_Size_type_nosscl@01@@Z
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x009393f0 __imp__OutputDebugStringA@4
+0x00939830 __imp__isdigit

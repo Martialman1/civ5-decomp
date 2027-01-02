@@ -1,0 +1,5 @@
+0x00928fa0 ??__Eg_kRecord_00a2d454@@YAXXZ
+0x00a2d454 ?g_kRecord_00a2d454@@3UStaticRecord_00928fa0@@A
+0x00936fa0 ?Destroy_00936fa0@@YAXXZ
+0x00889d93 _atexit
+0x007950f0 ??0SlotRecord_007950f0@@QAE@XZ

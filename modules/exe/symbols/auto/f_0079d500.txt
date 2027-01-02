@@ -1,0 +1,2 @@
+0x0079d500 ?OnMouseWheel@View_0079d500@@QAEXH@Z
+0x0079c960 ?OnMouseWheel@Camera_0079d500@@QAEXH@Z

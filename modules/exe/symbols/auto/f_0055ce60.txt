@@ -1,0 +1,17 @@
+0x0055ce60 ?OnDrag_0055ce60@Camera_0055c6b0@@QAEXPBUDragEvent_0055ce60@@@Z
+0x0080e754 _D3DXPlaneIntersectLine@16
+0x0084a9f0 ?GetPoint@PointSet_008e4a50@@QBEXAAUVec3_008e4a50@@H@Z
+0x005d6e60 ?GetPlace@View_005d6e60@@QAEXPBUVec2_005d6e60@@PAUVec3_005d6e60@@@Z
+0x01890328 ?g_kObject_01890328@@3VBanners_005dbc10@@A
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00c168d0 ?g_fGroundScale_00c168d0@@3MA
+0x00b4f72c ?g_fOption_00b4f72c@@3MA
+0x00c1656c ?g_wrapMode_00d90fbc@@3HA
+0x00c1657c ?g_fDefaultLeft_0055bbf0@@3MA
+0x00c16580 ?g_fDefaultRight_0055bbf0@@3MA
+0x00c16584 ?g_fZeroHeight_0055c100@@3MA
+0x00c16588 ?g_fDefaultTop_0055bbf0@@3MA
+0x00c1658c ?g_fDefaultBottom_0055bbf0@@3MA
+0x00c16594 ?g_fMapWidth_0055c100@@3MA
+0x0055c100 ?IsValid@Camera_0055c6b0@@AAEHABUVec3_0055c6b0@@@Z
+0x0080e75a _D3DXVec3Unproject@24

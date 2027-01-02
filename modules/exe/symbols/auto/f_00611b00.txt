@@ -1,0 +1,4 @@
+0x00611b00 ?BuildForRect@Outlines_00611a50@@QAEXABURect_00611b00@@UHex_0060edb0@@@Z
+0x006105a0 ?AddEdge@Outlines_00611a50@@AAEXI@Z
+0x00610dd0 ?MakeLoops@Outlines_00611a50@@AAEXPAUPool_00611a50@@UHex_0060edb0@@@Z
+0x00611560 ?EmitLoops@Outlines_00611a50@@AAEXPAUPool_00611a50@@UHex_0060edb0@@@Z

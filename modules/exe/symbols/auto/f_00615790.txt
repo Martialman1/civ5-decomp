@@ -1,0 +1,5 @@
+0x00615790 ?Find@Pieces_00615790@@QAEIPAURequest_00615790@@HHH_N@Z
+0x00614f60 ?Find@Finder_00615790@@QAEXPAURequest_00615790@@PAV?$FFastVector@UElem_006125d0@@$00$0CP@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_006125d0@@$00@@@@1PBUKey_00615790@@HHH@Z
+0x006148f0 ?Use@Finder_00615790@@QAEXUElem_006125d0@@@Z
+0x00614a80 ?Prepare@Pieces_00615790@@QAEXPAUPair_00615790@@0E@Z
+0x006125d0 ?GrowSize@?$FFastVector@UElem_006125d0@@$00$0CP@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_006125d0@@$00@@@@QAEXI@Z

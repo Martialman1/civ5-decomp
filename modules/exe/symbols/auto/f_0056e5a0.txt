@@ -1,0 +1,8 @@
+0x0056e5a0 ?Advance@Scene_005853d0@@QAEXM@Z
+0x0056ca10 ?WeighLights@LightSet_0056ca10@@QAEXXZ
+0x004f4440 ?Mix@Pose_004f4440@@QAEXHPAUMesh_004f5b80@@PAX@Z
+0x00567a60 ?PlaceTree@InstanceDrawer_005030b0@@QAEXHPAUMesh_004f5b80@@H@Z
+0x00859ea0 ?GetMember@MemberGetter_008f43d0@@QBEHXZ
+0x05df6038 ?g_ai_05df6038@@3PAHA
+0x05df6058 ?g_ai_05df6058@@3PAHA
+0x00889ce2 _memset

@@ -1,0 +1,8 @@
+0x007a9560 ?Redraw@Picture_007a9560@@QAEXH@Z
+0x00c16820 ?g_kFields_00c16820@@3VFieldOwner_00510a20@@A
+0x0045a540 ?Release@Cache_004b8280@@QAEXH@Z
+0x03fcf180 ?g_kCache_03fcf180@@3VCache_004b8280@@A
+0x007a57a0 ?Rebuild@RenderItem_007a57a0@@QAEXH@Z
+0x007a93e0 ?Draw@Drawing_007a9560@@QAEXABUTarget_007a9560@@ABUSource_007a9560@@@Z
+0x00652100 ?MakeTexture_00652100@@YAHHPAH@Z
+0x007a5930 ?Paint@Picture_007a9560@@QAEXHH@Z

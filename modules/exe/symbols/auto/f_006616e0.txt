@@ -1,0 +1,10 @@
+0x006616e0 ?BuildFlat2@Roads_00661e30@@QAEXPBUShape_006616e0@@00PBUVector3_0065fbf0@@IM@Z
+0x0065fbf0 ?GetCurveLength_0065fbf0@@YAMPBUVector3_0065fbf0@@0@Z
+0x004c24b0 ?GetClosedPoint_004c24b0@@YAXPAUVec3_00635a10@@HPBU1@MH@Z
+0x004c2650 ?GetClosedDirection_004c2650@@YAXPAUVec3_00635a10@@HPBU1@MH@Z
+0x0065f7e0 ?GrowSize@?$FFastVector@UElem_0065f7e0@@$00$0EA@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x0065fa80 ?GrowSize@?$FFastVector@UElem_0065fa80@@$00$0EA@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x0080e736 _D3DXMatrixRotationZ@8
+0x0080e772 _D3DXMatrixScaling@16
+0x0080e778 _D3DXVec3Transform@12
+0x00889fb0 __alloca_probe_16

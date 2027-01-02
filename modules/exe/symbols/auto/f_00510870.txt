@@ -1,0 +1,3 @@
+0x00510870 ?Run@Job_0050cf40@@UAEXH@Z
+0x0050dcf0 ?GetPoints@Terrain_0050dcf0@@QAEXABUPlace_0050dcf0@@USize_0050dcf0@@PAVPoints_0050d0e0@@@Z
+0x00b9bb84 ?g_pkPoints_00b9bb84@@3PAVPoints_0050d0e0@@A

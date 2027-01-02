@@ -1,0 +1,4 @@
+0x0085c750 ?SetLevel@Owner_0085c400@@QAEXI@Z
+0x00800290 ?AddEmitterGroup_00800290@@YAXPAUEmitterGroup_00800290@@PAUEmitterOwner_007fa630@@@Z
+0x00800350 ?RemoveEmitterGroup_00800350@@YAXPAUEmitterGroup_00800290@@PAPAUListOwner_0080ad70@@@Z
+0x0085c400 ?RemoveEmpty@Owner_0085c400@@QAEXXZ

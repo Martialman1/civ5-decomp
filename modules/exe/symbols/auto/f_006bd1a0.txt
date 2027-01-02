@@ -1,0 +1,6 @@
+0x006bd1a0 ??1Base_006bd1a0@@UAE@XZ
+0x00983338 ??_7Base_006bd1a0@@6B@
+0x0069f5a0 ??1Base_0068d0f0@@UAE@XZ
+0x006bce10 ?Shut_006bce10@Panel_004bb170@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

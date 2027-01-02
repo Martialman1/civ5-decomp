@@ -1,0 +1,3 @@
+0x00459870 ?SetColors@ColorTable_005d7260@@QAEXPBUColor_005d7260@@0I@Z
+0x008250d0 ?UpdateTexture@Renderer_00533410@@QAEXHPAVTextureData_00533410@@H@Z
+0x02ea1430 ?g_pkRenderer_00533410@@3PAVRenderer_00533410@@A

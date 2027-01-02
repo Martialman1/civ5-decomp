@@ -1,0 +1,6 @@
+0x004edd70 ?Upload@Layer_004ee0f0@@AAEXXZ
+0x006c7fd0 ?CreatePlayer_004edd70@@YA?AVPlayerHandle_004edd70@@W4PlayerType_004edd70@@@Z
+0x004ea520 ?ClearDrawing@Border_004ea520@@QAEXXZ
+0x004ed370 ?DrawMinor@Layer_004ee0f0@@AAEXPBUArea_004edd70@@@Z
+0x004eca60 ?DrawMajor@Layer_004ee0f0@@AAEXPBUArea_004edd70@@@Z
+0x004ec7a0 ?Flush@Layer_004ee0f0@@AAEXPAI@Z

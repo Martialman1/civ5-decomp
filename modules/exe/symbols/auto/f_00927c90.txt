@@ -1,0 +1,7 @@
+0x00927c90 ??__Eg_strVersion_00927c90@@YAXXZ
+0x00936390 ??__Fg_strVersion_00927c90@@YAXXZ
+0x060275d0 ?g_strVersion_00927c90@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A
+0x00889d93 _atexit
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00a17818 ??_C@_0BA@JGHJMFPI@UNKNOWN?5VERSION?$AA@

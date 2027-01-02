@@ -1,0 +1,4 @@
+0x00927dc0 ??__Eg_kRecords_06027638@@YAXXZ
+0x06027638 ?g_kRecords_06027638@@3URecords_00927dc0@@A
+0x00936550 ?FreeRecords_00936550@@YAXXZ
+0x00889d93 _atexit

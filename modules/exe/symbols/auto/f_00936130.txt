@@ -1,0 +1,5 @@
+0x00936130 ??__Eg_kItems_05df8118@@YAXXZ
+0x05df8118 ?g_kItems_05df8118@@3UItems_00936130@@A
+0x009cbeb8 ??_7Item_00936130@@6B@
+0x00938480 ?ReleaseItems_00938480@@YAXXZ
+0x00889d93 _atexit

@@ -1,0 +1,2 @@
+0x005de210 ?GetCurvePoint_005de210@@YAXUResult_005de210@@HUIterator_005de210@@MH@Z
+0x00a2df44 ?g_aafWeights_00a2df44@@3QAY02$$CBMA

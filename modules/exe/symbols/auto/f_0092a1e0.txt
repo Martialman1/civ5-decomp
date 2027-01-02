@@ -1,0 +1,12 @@
+0x0092a1e0 ??__Eg_kSession_02895200@@YAXXZ
+0x00937390 ??__Fg_kSession_02895200@@YAXXZ
+0x02895200 ?g_kSession_02895200@@3VSession_0092a1e0@@A
+0x00965c98 ??_7Session_0092a1e0@@6B@
+0x005f2180 ??0Owner_005f2180@@QAE@XZ
+0x005f20f0 ?Reserve@Elems_0092a1e0@@QAEXI@Z
+0x0046cc20 ??0File_0046cc20@@QAE@PB_WHHH@Z
+0x005f3300 ??1Part_0092a1e0@@QAE@XZ
+0x0045a1c0 ??1File_0092a1e0@@UAE@XZ
+0x00889ce2 _memset
+0x00889d93 _atexit
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

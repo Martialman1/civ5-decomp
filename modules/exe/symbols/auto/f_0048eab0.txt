@@ -1,0 +1,9 @@
+0x0048eab0 ??0Object_0048eab0@@QAE@PAVMachines_00865d00@@@Z
+0x0048f090 ?Reserve@?$Array_00464370@PAUUnk_0046f570@@@@QAEXI@Z
+0x00a1bbf0 ??_7Object_0048eab0@@6B@
+0x0045e0a0 ??2@YAPAXI@Z
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z

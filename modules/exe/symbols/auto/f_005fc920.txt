@@ -1,0 +1,7 @@
+0x005fc920 ?Triangulate_005fc920@@YAIPBUVec2_005fc920@@0AAV?$FStaticVector@UElem_005fa570@@$0CA@$00$0DH@$0A@@@@Z
+0x005fa610 ?GetArea_005fc920@@YAMPBUVec2_005fc920@@0@Z
+0x005fa680 ?IsInside_005fc920@@YA_NPBUVec2_005fc920@@0ABU1@@Z
+0x006644e0 ?TriangleArea_005fc920@@YAMPBUVec2_005fc920@@00@Z
+0x005fa570 ?GrowSize@?$FStaticVector@UElem_005fa570@@$0CA@$00$0DH@$0A@@@QAEXI@Z
+0x009395d8 __imp_?quiet_NaN@?$numeric_limits@M@std@@SAMXZ
+0x00889fb0 __alloca_probe_16

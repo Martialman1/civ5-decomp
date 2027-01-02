@@ -1,0 +1,3 @@
+0x00496270 ?GetFolder_00496270@@YAPB_WH@Z
+0x00477420 ?GetFolder@Folders_004964f0@@QAEPB_WH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

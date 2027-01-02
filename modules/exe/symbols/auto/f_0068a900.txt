@@ -1,0 +1,11 @@
+0x0068a900 ?OnChoice@Chooser_0068a900@@QAEXABUMessage_0068a900@@@Z
+0x006899a0 ?Insert@Places_0068aeb0@@QAE?AUPlaced_0068aeb0@@ABUCoord_0068aeb0@@@Z
+0x00668a90 ?Clear@Places_0068aeb0@@QAEXXZ
+0x01893980 ?g_iFirstSlot_0079e860@@3HA
+0x01893c48 ?g_akCallbacks_01893c48@@3PAUCallback_0068aeb0@@A
+0x00b2208c ?g_aiRingPlots_00b2208c@@3QBHB
+0x00689d40 ?PostPlots@PlotSet_00689d40@@QAEX_N@Z
+0x00689f00 ?SetMode@Selector_00689f00@@QAEXH@Z
+0x006c7f60 ?CreateMap_0068a900@@YA?AU?$Created_0068a900@VMap_0068a900@@@@XZ
+0x006c7ea0 ?CreateGame_0068a900@@YA?AU?$Created_0068a900@VGame_0068a900@@@@XZ
+0x006c8230 ?GetCityPlotAtIndex_0068a900@@YA?AU?$Created_0068a900@VICvPlot1_006c8230@@@@HHH@Z

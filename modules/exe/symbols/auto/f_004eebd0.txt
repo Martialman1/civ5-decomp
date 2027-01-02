@@ -1,0 +1,7 @@
+0x004eebd0 ?Clear@Third_00651e50@@QAEXXZ
+0x00c16594 ?g_fMapWidth_0055c100@@3MA
+0x00c16598 ?g_fMapHeight_00c16598@@3MA
+0x00a2b694 ?g_fCellWidth_00a2b694@@3MA
+0x00a2b698 ?g_fCellHeight_00a2b698@@3MA
+0x004ee270 ?Init_004ee270@FBin2D@@QAEXXZ
+0x004ee820 ?Clear@Grid_004ee820@@QAEXXZ

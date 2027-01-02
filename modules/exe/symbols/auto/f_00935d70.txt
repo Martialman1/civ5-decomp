@@ -1,0 +1,2 @@
+0x00935d70 ??__Eg_akRecords_05baf480@@YAXXZ
+0x05baf480 ?g_akRecords_05baf480@@3PAURecord_00935d70@@A

@@ -1,0 +1,6 @@
+0x0052d980 ?UpdateItem@Owner_0052e5a0@@AAEXPAUItem_0052e5a0@@PAUContext_0052e5a0@@@Z
+0x00526770 ?At@CellGrid_00526770@@QAEAAUCell_00526770@@UCoord_004b68e0@@@Z
+0x004c03f0 ?ToHex@MapGrid_004b68e0@@QBE?AUHexVector_004c0190@@HH@Z
+0x006356c0 ?DrawEdge@Rivers_006356c0@@QAEXPBUEdge_006348e0@@HH@Z
+0x004d0cf0 ?WrapHex_004d0cf0@@YAXPAUHexVector_004c0190@@@Z
+0x00a34b88 ?g_kObject_00a34b88@@3VTable_005dc3b0@@A

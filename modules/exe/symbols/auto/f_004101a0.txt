@@ -1,0 +1,2 @@
+0x004101a0 ?DeleteMod@InstalledMods_004101a0@@QAE_NPBDH_N@Z
+0x00410030 ?DeleteMod@ModPathFilter_00410030@@SG_NPAV1@PBVConnection@Database@@PBDH@Z

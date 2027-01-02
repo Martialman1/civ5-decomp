@@ -1,0 +1,5 @@
+0x00850350 ?RemoveFinished_00850350@Renderer_0084e240@@QAEXXZ
+0x0084f330 ??$_Copy_opt@PAURec_00850120@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURec_00850120@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x0084f990 ??$_Destroy_range@V?$FSTL_Tagged_Allocator@URec_00850120@@$0A@$0A@$03@@@std@@YAXPAURec_00850120@@0AAV?$FSTL_Tagged_Allocator@URec_00850120@@$0A@$0A@$03@@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x0091f550 ?ReachedThreshold_0091f550@@YA_NPBUUnk_009bc170@@@Z
+0x0091fb60 ?FreeBlend_0091fb60@@YAXH@Z

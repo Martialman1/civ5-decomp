@@ -1,0 +1,9 @@
+0x006c6e80 ??0RefObject_006c69b0@@QAE@AAV?$list@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@std@@@Z
+0x00984748 ??_7RefObject_006c69b0@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x006c6cb0 ??$_Insert@V?$_Iterator@$0A@@?$list@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@std@@@?$vector@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@std@@QAEXV?$_Vector_const_iterator@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@1@V?$_Iterator@$0A@@?$list@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@1@1Uforward_iterator_tag@1@@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@
+0x00a13e8c ??_7logic_error@std@@6B@
+0x00a13e9c ??_7length_error@std@@6B@

@@ -1,0 +1,9 @@
+0x005079d0 ?RebuildUnits_005079d0@HandlerSet_00507ee0@@QAEXI@Z
+0x0049a900 ?_Insert_n@?$vector@DV?$allocator@D@std@@@std@@IAEXV?$_Vector_const_iterator@DV?$allocator@D@std@@@2@IABD@Z
+0x00502910 ?BuildMatrix_00502910@@YAXPAUMatrix_00502910@@MMMABUVector_00502910@@@Z
+0x00501f10 ?SetValue_00501f10@ItemTableHolder_00501ec0@@QAEXIHM@Z
+0x00b877b0 ?g_kObject_00b877b0@@3VScreen_005066b0@@A
+0x00502410 ?ResetEffect@UnitVis_00502410@@QAE_NXZ
+0x005075d0 ?Prepare@System_00507420@@QAEXPAVUnitVis_00502410@@PAUHandle_00507580@@@Z
+0x02895008 ?g_msgQueues_02895008@@3PAVMessageQueue_005d9d50@@A
+0x02894a00 ?g_kMessageHandlers_02894a00@@3UMessageHandlers_02894a00@@A

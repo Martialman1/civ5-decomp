@@ -1,0 +1,3 @@
+0x0052a190 ?GetCurvePoint_0052a190@@YAXUResult_0052a190@@HUIterator_0052a190@@MH@Z
+0x00a2ae44 ?g_aafWeights_00a2ae44@@3QAY02$$CBMA
+0x00889ec0 _floor

@@ -1,0 +1,3 @@
+0x0044cbf0 ?GetTargetState@Holder_0044cb50@@QAEHXZ
+0x060273e8 ?g_pHost_007daf60@@3PAVTable_0043a3f0@@A
+0x00939648 __imp__ldiv

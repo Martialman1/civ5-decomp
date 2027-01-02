@@ -1,0 +1,2 @@
+0x00842f90 ?DeleteManager_00842f90@@YAXXZ
+0x00b4a3c0 ?ms_pInstance@Manager_004e4390@@2PAV1@A

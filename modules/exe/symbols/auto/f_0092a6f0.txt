@@ -1,0 +1,15 @@
+0x0092a6f0 ??__Eg_kOwner_00b1fb10@@YAXXZ
+0x00937830 ??__Fg_kOwner_00b1fb10@@YAXXZ
+0x00b1fb10 ?g_kOwner_00b1fb10@@3VOwner_0064b420@@A
+0x00889d93 _atexit
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x00481510 ??0Object_00481510@@QAE@H@Z
+0x0064b420 ??1Owner_0064b420@@QAE@XZ
+0x0045e060 ??3@YAXPAX@Z
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z

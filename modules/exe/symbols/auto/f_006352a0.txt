@@ -1,0 +1,2 @@
+0x006352a0 ?Update@View_006353a0@@QAEXXZ
+0x006350c0 ?Clear@RecordArray_006350c0@@QAEXXZ
